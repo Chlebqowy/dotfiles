@@ -567,8 +567,6 @@ binds {
     Mod+o hotkey-overlay-title="swaync client toggle" { spawn "swaync-client" "-t"; }
     Mod+Shift+Backslash hotkey-overlay-title="file manager" { spawn "kitty" "spf"; }
     Mod+Backslash hotkey-overlay-title="code/text editor" { spawn "code"; }
-    Mod+ISO_Level3_Shift+D cooldown-ms=100 hotkey-overlay-title="vlc louder 
-    Mod+ISO_Level3_Shift+Q hotkey-overlay-title="music off" { spawn "pkill" "vlc"; }
     
     // Use spawn-sh to run a shell command. Do this if you need pipes, multiple commands, etc.
     // Note: the entire command goes as a single argument. It's passed verbatim to `sh -c`.

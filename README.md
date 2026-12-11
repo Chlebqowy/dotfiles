@@ -138,6 +138,7 @@ ChatGPT and Claude for helping me when I couldn't find docs, so:
 fontconfig, new picom syntax, and getting the i3 IPC  
 and to troubleshoot waybar and niri  
 This readme hasn't been AI generated but I've had a model proofread it.  
+Claude (Claude Code) was used to sync everything: it compared my live configs with this repo, resolved conflicts and added the missing dots (cava, ble.sh, fontconfig).  
 
 ## License
 [MIT](LICENSE) for the configs, scripts and my code  
