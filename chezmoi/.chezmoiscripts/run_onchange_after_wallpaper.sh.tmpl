@@ -1,0 +1,12 @@
+#!/usr/bin/fish
+# svg: {{ include "Pictures/Wallpapers/Cyan-fill-square.svg.tmpl" | sha256sum }}
+# svg2: {{ include "Pictures/Wallpapers/Multicolor-border-diamond.svg.tmpl" | sha256sum }}
+{{- /*tojson because string is needed*/ -}}
+# theme: {{ index .themes .theme | toJson | sha256sum }}
+set wpdir $HOME/Pictures/Wallpapers
+# Not magick because of the opensuse safety policy
+inkscape $wpdir/Cyan-fill-square.svg --export-width=2560 --export-height=1440 --export-filename=$wpdir/Cyan-fill-square.png
+inkscape $wpdir/Multicolor-border-diamond.svg --export-width=2560 --export-height=1440 --export-filename=$wpdir/Multicolor-border-diamond.png
+# Resized double to downscale, low res inkscape export mixes color
+# magick $wpdir/Cyan-fill-square.png -filter point -resize 160x60 $wpdir/Cyan-fill-square.png
+# magick $wpdir/Cyan-fill-square.png -filter point -resize 2560x1440 $wpdir/Cyan-fill-square.png

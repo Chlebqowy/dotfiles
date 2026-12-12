@@ -1,0 +1,46 @@
+{{- $t := index .themes .theme }}
+color-link default "{{$t.text}},{{$t.bg}}"
+color-link comment "{{$t.gray}}"
+# hi
+# This is a big comment
+
+# TODO customise bottom bar 
+
+color-link identifier "{{$t.aqua}}"
+color-link identifier.class "{{$t.aqua}}"
+color-link identifier.var "{{$t.dark_aqua}}"
+
+color-link constant "{{$t.dark_red}}"
+color-link constant.number "{{$t.red}}" 
+color-link constant.string "{{$t.orange}}"
+
+color-link type "{{$t.green}}"
+color-link type.keyword "{{$t.green}}"
+
+color-link special "{{$t.blue}}"
+color-link statement "{{$t.magenta}}"
+
+color-link error "bold {{$t.red}}"
+color-link todo "bold {{$t.yellow}}"
+
+color-link diff-added "{{$t.dark_green}}"
+color-link diff-modified "{{$t.orange}}" 
+color-link diff-deleted "{{$t.dark_red}}"
+
+#color-link gutter-error "#E78284"
+#color-link gutter-warning "#E5C890"	
+
+color-link statusline "{{$t.aqua}},{{$t.lighter_bg}}"
+#color-link statusline "#ffffff,#227744" 
+#color-link statusline "#75ff98,#5b5757"
+color-link tabbar "#b2ffc5,#3f8f62"
+color-link indent-char "default"
+
+color-link line-number "{{$t.dark_blue}}"
+color-link current-line-number "{{$t.blue}},{{$t.lighter_bg}}"
+color-link cursor-line "{{$t.lighter_bg}}"
+
+color-link type.extended "default"
+
+color-link divider "#3f8f62,#75ff98"
+color-link message "{{$t.green}}"

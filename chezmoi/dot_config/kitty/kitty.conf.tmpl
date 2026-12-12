@@ -1,0 +1,56 @@
+{{- $t := index .themes .theme }}
+# all useless parts of this config have been removed
+# find docs elsewhere
+
+shell /usr/bin/fish
+
+font_size {{$t.base_font_size}}
+
+foreground {{$t.text}}
+background {{$t.bg}}
+
+selection_foreground {{$t.black}}
+selection_background {{$t.white}}
+
+cursor_shape block
+cursor {{$t.white}}
+cursor_text_color {{$t.black}}
+shell_integration no-cursor
+
+background_opacity 0.9
+background_blur 1
+
+# BEGIN_KITTY_FONTS
+font_family      family='{{$t.font}}'
+bold_font        family='{{$t.font}}'
+italic_font      family='{{$t.font}}'
+bold_italic_font family='{{$t.font}}'
+# END_KITTY_FONTS
+
+map ctrl+shift+left no_op
+map ctrl+shift+right no_op
+
+#: black
+color0 {{$t.black}}
+color8 {{$t.dark_gray}}
+#: white
+color7 {{$t.gray}}
+color15 {{$t.white}}
+#: red
+color1  {{$t.dark_red}}
+color9 {{$t.red}}
+#: green
+color2  {{$t.dark_green}}
+color10 {{$t.green}}
+#: yellow
+color3  {{$t.orange}}
+color11 {{$t.yellow}}
+#: blue
+color4  {{$t.dark_blue}}
+color12 {{$t.blue}}
+#: magenta
+color5  {{$t.purple}}
+color13 {{$t.magenta}}
+#: cyan
+color6  {{$t.dark_aqua}}
+color14 {{$t.aqua}}

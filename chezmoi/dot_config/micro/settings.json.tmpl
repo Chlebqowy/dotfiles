@@ -1,0 +1,18 @@
+{{- $t := index .themes .theme }}
+{{- $o := $t.opener -}}
+{{- $c := $t.closer -}}
+{{- $f := $t.fill -}}
+{
+    "tabsize": 4,
+    "colorscheme": "chlebqowy",
+    "basename": true,
+    "diffgutter": true,
+    "matchbracestyle": "highlight",
+    "multiopen": "vsplit",
+	 "ft:python": {
+    	"showchars": "tab",
+    	"tabsize": 4,
+    },
+    "statusformatl": " {{$o}}{{$f}} $(filename) L$(line) C$(col) {{$f}}{{$c}} ",
+    "statusformatr": "{{$o}}{{$f}} $(modified) $(opt:filetype) {{$f}}{{$c}} ",
+}

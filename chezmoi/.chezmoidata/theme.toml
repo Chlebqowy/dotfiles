@@ -1,0 +1,33 @@
+theme = "tty-like"
+[themes.tty-like]
+focused_border = "#339955"
+unfocused_border = "#333333"
+
+red = "#e81919" # red feels stronger than other colors
+dark_red = "#aa0f0f"
+yellow = "#ffff00"
+dark_aqua = "#11AAAF"
+aqua = "#11EEFF"
+dark_blue = "#003FAF"
+blue = "#0055FF"
+orange = "#FF7F00"
+white = "#FFFFFF"
+black = "#000000"
+dark_gray = "#7F7F7F"
+gray = "#AFAFAF"
+green = "#22DD22"
+dark_green = "#229F22"
+purple = "#9900BB"
+magenta = "#BB00DD"
+
+text = "#FCFCFC"
+bg = "#000000"
+lighter_bg = "#444444"
+
+fill = "-"
+opener = "<"
+closer = ">"
+
+font = "BigBlueTermPlus Nerd Font Mono"
+base_font_size = 16
+# read config.py for qtile keybinds and apps

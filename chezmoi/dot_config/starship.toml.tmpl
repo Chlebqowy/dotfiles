@@ -1,0 +1,122 @@
+{{- $t := index .themes .theme }}
+{{- $o := $t.opener -}}
+{{- $c := $t.closer -}}
+{{- $f := $t.fill -}}
+
+
+"$schema" = 'https://starship.rs/config-schema.json'
+palette = 'minimal'
+format = """
+[ ](bg:bg)\
+[{{$o}}{{$f}}](aqua bg:bg)[$directory]()[{{$f}}{{$c}}](aqua bg:bg)\
+[$git_branch]()\
+[$git_state]()\
+[$git_status]()\
+[$git_metrics]()\
+[$fill]()\
+\
+[{{$o}}{{$f}}](red bg:bg)[$username]()[{{$f}}{{$c}}](red bg:bg)\ 
+[$rust]()\
+[$python]()\
+[$cpp]()\
+[$c]()\
+[ ](bg:bg)
+[$status]() \
+"""
+
+[palettes.minimal]
+red = "{{$t.red}}"
+dark_red = "{{$t.dark_red}}"
+blue = "{{$t.blue}}"
+aqua = "{{$t.aqua}}"
+orange = "{{$t.orange}}"
+white = "{{$t.white}}"
+yellow = "{{$t.yellow}}"
+gray = "{{$t.gray}}"
+bg = "{{$t.lighter_bg}}"
+
+
+[directory]
+truncation_length = 5
+truncation_symbol = ".../"
+style = "fg:aqua bg:bg"
+read_only_style = "fg:dark_red"
+format = "[$path]($style)"
+
+[time]
+disabled = false
+use_12hr = true
+style = "fg:aqua bg:bg"
+format = "[$time]($style)"
+
+[username]
+show_always = true
+style_user = "fg:red bg:bg"
+style_root = "fg:dark_red bg:bg"
+format = "[$user]($style)"
+
+[status]
+disabled = false
+style = "fg:white"
+failure_style = "fg:red"
+symbol = "\\$"
+success_symbol = "\\$"
+#pipestatus = true
+#pipestatus_format = "[$pipestatus] => [$common_meaning$signal_name$maybe_int $symbol ]($style)"
+format = "[-<$symbol]($style)"
+
+[os]
+disabled = false
+style = "fg:blue bg:bg"
+format = "[$name]($style)"
+
+[hostname]
+ssh_only = false
+format = '[$hostname](red bg:bg)'
+trim_at = '.companyname.com'
+disabled = false
+
+[rust]
+disabled = false
+format = "[ {{$o}}{{$f}}]($style)[rs $version]($style)[{{$f}}{{$c}}]($style)"
+style = "fg:orange bg:bg"
+
+[python]
+disabled = false
+format = "[ {{$o}}{{$f}}]($style)[py $version]($style)[{{$f}}{{$c}}]($style)"
+style = "fg:yellow bg:bg"
+
+[cpp]
+disabled = false
+format = "[ {{$o}}{{$f}}]($style)[cpp $version]($style)[{{$f}}{{$c}}]($style)"
+style = "fg:blue bg:bg"
+
+[c]
+disabled = false
+format = "[ {{$o}}{{$f}}]($style)[c $version]($style)[{{$f}}{{$c}}]($style)"
+style = "fg:gray bg:bg"
+
+[git_branch]
+format = "[ {{$o}}{{$f}}$branch]($style)"
+style = "fg:green bg:bg"
+
+[git_state]
+format = "[ $state $progress_current/$progress_total]($style)"
+style = "fg:green bg:bg"
+
+[git_metrics]
+disabled = false
+format = "[ +$added -$deleted {{$f}}{{$c}}]($added_style)"
+added_style = "fg:green bg:bg"
+
+[git_status]
+disabled = false
+format = "[ $ahead$behind$diverged]($style)"
+style = "fg:green bg:bg"
+ahead = " A${count} "
+diverged = "D: A${ahead_count} B${behind_count} "
+behind = " B${count} "
+
+[fill]
+symbol = " "
+style = "bg:bg"
