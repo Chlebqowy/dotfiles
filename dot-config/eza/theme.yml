@@ -1,0 +1,115 @@
+colourful: true
+
+filekinds:
+  normal: {foreground: Default}
+  directory: {foreground: Cyan}
+  symlink: {foreground: LightBlue}
+  pipe: {foreground: Yellow}
+  block_device: {foreground: Yellow, is_bold: true}
+  char_device: {foreground: LightYellow, is_bold: true}
+  socket: {foreground: Red, is_bold: true}
+  special: {foreground: Yellow}
+  executable: {foreground: Green, is_bold: true}
+  mount_point: {foreground: Blue, is_bold: true, is_underline: true}
+
+perms:
+  user_read: {foreground: Yellow, is_bold: true}
+  user_write: {foreground: Yellow, is_bold: true}
+  user_execute_file: {foreground: Yellow, is_bold: true, is_underline: true}
+  user_execute_other: {foreground: Yellow, is_bold: true}
+  group_read: {foreground: LightRed}
+  group_write: {foreground: LightRed}
+  group_execute: {foreground: LightRed}
+  other_read: {foreground: LightMagenta}
+  other_write: {foreground: LightMagenta}
+  other_execute: {foreground: LightMagenta}
+  special_user_file: {foreground: Blue}
+  special_other: {foreground: Blue}
+  attribute: {foreground: Default}
+
+size:
+  major: {foreground: Green, is_bold: true}
+  minor: {foreground: Green}
+  number_byte: {foreground: Cyan, is_bold: true}
+  number_kilo: {foreground: Cyan, is_bold: true}
+  number_mega: {foreground: Green, is_bold: true}
+  number_giga: {foreground: LightGreen, is_bold: true}
+  number_huge: {foreground: LightCyan, is_bold: true}
+  unit_byte: {foreground: Cyan}
+  unit_kilo: {foreground: Cyan}
+  unit_mega: {foreground: Green}
+  unit_giga: {foreground: LightGreen}
+  unit_huge: {foreground: LightCyan}
+
+users:
+  user_you: {foreground: Red, is_bold: true}
+  user_root: {foreground: LightRed}
+  user_other: {foreground: LightRed}
+  group_yours: {foreground: Yellow, is_bold: true}
+  group_other: {foreground: LightYellow}
+  group_root: {foreground: LightYellow}
+
+links:
+  normal: {foreground: Red, is_bold: true}
+  multi_link_file: {foreground: Red, background: Yellow}
+
+git:
+  new: {foreground: Green}
+  modified: {foreground: Blue}
+  deleted: {foreground: Red}
+  renamed: {foreground: Yellow}
+  typechange: {foreground: Purple}
+  ignored: {foreground: Default, is_dimmed: true}
+  conflicted: {foreground: Red}
+
+git_repo:
+  branch_main: {foreground: Green}
+  branch_other: {foreground: Yellow}
+  git_clean: {foreground: Green}
+  git_dirty: {foreground: Yellow}
+
+security_context:
+  colon: {foreground: Default, is_dimmed: true}
+  user: {foreground: Blue}
+  role: {foreground: Green}
+  typ: {foreground: Yellow}
+  range: {foreground: Cyan}
+
+file_type:
+  image: {foreground: LightGreen}
+  video: {foreground: Purple, is_bold: true}
+  music: {foreground: Cyan}
+  lossless: {foreground: Cyan, is_bold: true}
+  crypto: {foreground: Green, is_bold: true}
+  document: {foreground: Green}
+  compressed: {foreground: LightCyan}
+  temp: {foreground: White}
+  compiled: {foreground: Yellow}
+  build: {foreground: Yellow, is_bold: true, is_underline: true}
+  source: {foreground: Yellow, is_bold: true}
+
+punctuation: {foreground: DarkGray, is_bold: true}
+date: {foreground: Magenta}
+inode: {foreground: Purple}
+blocks: {foreground: Cyan}
+header: {foreground: Default, is_underline: true}
+octal: {foreground: Purple}
+flags: {foreground: Default}
+
+symlink_path: {foreground: LightBlue}
+control_char: {foreground: Red}
+broken_symlink: {foreground: LightRed}
+broken_path_overlay: {foreground: Default, is_underline: true}
+
+filenames:
+  # Custom filename-based overrides
+  # Cargo.toml: {icon: {glyph: 🦀}}
+
+extensions:
+  # Custom extension-based overrides
+  rs: {filename: {foreground: Yellow}}
+  cpp: {filename: {foreground: Blue}}
+  hpp: {filename: {foreground: Blue}}
+  c: {filename: {foreground: LightGray}}
+  h: {filename: {foreground: LightGray}}
+  py: {filename: {foreground: LightYellow}}
