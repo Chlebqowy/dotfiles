@@ -1,0 +1,51 @@
+{{- $t := index .themes .theme }}
+{{- $o := $t.opener_dunst -}}
+{{- $c := $t.closer_dunst -}}
+{{- $f := $t.fill -}}
+
+[global]
+monitor = 0
+enable_posix_regex = true
+width = {{$t.notif_w}}
+height = ({{$t.notif_h_min}}, {{$t.notif_h_max}})
+notification_limit = 5
+origin = top-left
+scale = 1
+icon_corner_radius = 0
+corner_radius = 0
+text_icon_padding = 10
+frame_width = {{$t.border}}
+gap_size = {{$t.gap}}
+sort = urgency_descending
+idle_threshold = 0
+font = {{$t.font}}
+format = "<span bgcolor='{{$t.lighter_bg}}' allow_breaks='false'> <span foreground='{{$t.aqua}}'>{{$o}}{{$f}}%a{{$f}}{{$c}}</span>                                                                                                                                 </span>\n%s\n%b%p"
+; Continues on the right, just spammed spaces to make the gray cover the line
+stack_duplicates = false
+icon_theme = "Mint-X-Aqua, Cosmic, Adwaita, Memphis98, breeze_dark"
+browser = "firefox"
+mouse_left_click = do_action, open_url, remove_current
+mouse_right_click = remove_current
+mouse_middle_click = close_all
+ignore_dbusclose = true
+vertical_alignment = top
+alignment = left
+markup = full
+frame_color = "{{$t.blue}}"
+background = "{{$t.bg}}"
+timeout = 5
+; idle_threshold = 10
+
+[discord]
+appname="[Dd]iscord"
+frame_color = "{{$t.purple}}"
+format = "<span bgcolor='{{$t.lighter_bg}}' allow_breaks='false'> <span foreground='{{$t.magenta}}'>{{$o}}{{$f}}%a{{$f}}{{$c}}</span>                                                                                                                                 </span>\n%s\n%b%p"
+[firefox]
+appname="[Ff]irefox"
+frame_color = "{{$t.dark_orange}}"
+format = "<span bgcolor='{{$t.lighter_bg}}' allow_breaks='false'> <span foreground='{{$t.orange}}'>{{$o}}{{$f}}%a{{$f}}{{$c}}</span>                                                                                                                                 </span>\n%s\n%b%p"
+[kitty]
+appname="[Kk]itty"
+frame_color = "{{$t.dark_green}}"
+format = "<span bgcolor='{{$t.lighter_bg}}' allow_breaks='false'> <span foreground='{{$t.green}}'>{{$o}}{{$f}}%a{{$f}}{{$c}}</span>                                                                                                                                 </span>\n%s\n%b%p"
+
