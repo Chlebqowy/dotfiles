@@ -5,5 +5,5 @@ Rofi
 Wm
 Htop
 Eza
-cava maybe
+Some cool ascii visualiser maybe
 fastfetch maybe
